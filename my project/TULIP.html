@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TULIP</title>
+</head>
+<body>
+    <style>
+        body{
+  height: 100vh;
+  background: linear-gradient(135deg,  #e484a3,#eda4a6,  #dda4c4f4 , #e3afbe);
+  background-size: 400% 400%;
+  animation: gradientAnimation 4s ease infinite;
+}
+
+@keyframes gradientAnimation {
+  2% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+h1{
+    color: #f4c0d0;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 600%;
+    text-align: left;
+    text-shadow: 2px 5px rgba(30, 7, 30, 0.533);
+    margin: 3.5rem ;
+}
+.se1{
+    display: flex;
+  justify-content: space-between;
+  align-items:  center;
+  max-width: 1400px;
+ gap: 4rem; /*عشان تكون متبتعده*/
+  height: 400px;
+  border-radius: 10px 10px 0px 10px;
+  background-color: #e9bfcec9; 
+ margin: 2rem 0rem auto  ; /* المسافه الي بين الصفحات او عشان ماتكون في الطرف*/
+
+}
+img{
+    display: flex;
+    justify-content: left 20px;
+    border-radius: 255px 255px 20px 20px ;
+    width: 65%;
+    height: 155%;
+  margin: 2rem auto  ; /* المسافه الي بين الصفحات او عشان ماتكون في الطرف*/
+
+}
+.slide-down {
+  position: relative;
+  top: -70px; /* خففنا الارتفاع *//* تبدأ من فوق */
+  opacity: 0;/* تكون مخفية أولاً */
+  animation: slideDown 1.5s ease-out forwards;/* المدة وطريقة الحركة */
+}
+
+@keyframes slideDown {
+  0% {
+    top: -50px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;/* توصل لمكانها الطبيعي */
+    opacity: 1;/* توصل لمكانها الطبيعي */
+  }
+}
+
+pre{
+    font-size: 1.9pc;/*لحجم الكلام*/
+  color: #350a34; 
+  font-family: 'Courier New', Courier, monospace;
+   gap: 4rem; /*عشان تكون متبتعده*/
+  margin: 2rem auto  ; /* المسافه الي بين الصفحات او عشان ماتكون في الطرف*/
+
+}
+button {
+  background: linear-gradient(135deg, #c87598, #fdc1b0);
+  border: none;
+  color: rgb(236, 220, 229);
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-size: 25px;
+  transition: 0.3s;
+  gap: 4rem; /*عشان تكون متبتعده*/
+  margin: 3rem 8rem auto  ; /* المسافه الي بين الصفحات او عشان ماتكون في الطرف*/
+  text-align: center;
+  margin-bottom:25px ;
+ font-family: 'Courier New', Courier, monospace;
+
+}
+
+button:hover {
+  box-shadow: 0 12px 48px color(srgb red green blue);
+  transform: scale(1.05);
+  transition: box-shadow 1.25s;}
+
+    </style>
+  
+
+    
+    <h1>TULIP</h1>
+    <section class="se1">
+        
+       <pre>    The tulip belongs to the Liliaceae family
+    and originates from Central Asia and Turkey.
+    It blooms in spring and grows from bulbs 
+    that store nutrients. Its wide range of colors 
+    comes from genetic variation among cultivars.</pre>
+   <img src="تنزيل (1).jpg" class="slide-down ">     
+</section>
+<button onclick="history.back()">Backtrack</button>
+
+<section class="123"></section>
+</body>
+</html>
